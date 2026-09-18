@@ -6,7 +6,7 @@ main:
     url: /assets/cv.pdf
   - title: "Research"
     url: /research/
-  - title: "Software"
-    url: /software/
-  # - title: "Photos"
-  #   url: /moments/
+  - title: "Code"
+    url: /code/
+  - title: "Photos"
+    url: /moments/

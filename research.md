@@ -88,7 +88,7 @@ The MIRI/F770W detection of JADES-GS-z14-0 (*z = 14*) is blended with a bright f
 
 Wu et al. (2026) [*The Astronomical Journal*, 172, 105](https://iopscience.iop.org/article/10.3847/1538-3881/ae8254)
 
-Wisps are among the most severe scattered-light artifacts in JWST/NIRCam, contaminating nearly a quarter of the area in certain detectors, and their morphology changes from exposure to exposure. Therefore, subtraction with a single fixed template may leave noticeable residuals. We developed a data-driven method that models each wisp as a combination of components learned from the data by non-negative matrix factorization (NMF), which captures the morphological variation of wisps. This method is part of the JADES data reduction pipeline and is released as the [NMFwisp](/software/) package.
+Wisps are among the most severe scattered-light artifacts in JWST/NIRCam, contaminating nearly a quarter of the area in certain detectors, and their morphology changes from exposure to exposure. Therefore, subtraction with a single fixed template may leave noticeable residuals. We developed a data-driven method that models each wisp as a combination of components learned from the data by non-negative matrix factorization (NMF), which captures the morphological variation of wisps. This method is part of the JADES data reduction pipeline and is released as the [NMFwisp](/code/) package.
 
 </div>
 <div class="entry-fig" markdown="1">

@@ -336,7 +336,7 @@ body.gallery-modal-open {
   text-decoration: underline;
 }
 
-/* Research and Software pages: a wider content column, with each figure set beside its text. */
+/* Research and Code pages: a wider content column, with each figure set beside its text. */
 $wide-page-width: 1020px;
 
 html:has(body.wide-figures) {
@@ -381,6 +381,15 @@ body.wide-figures {
   .entry-fig figure img {
     width: 100%;
     height: auto;
+  }
+}
+
+/* Home page: first-author publication list, set smaller than the body text. */
+.page__content .home-publications {
+  p,
+  li {
+    font-size: 0.855em; /* 5% below the theme's 0.9em body text */
+    text-align: left; /* entries use hard line breaks, so justified text would stretch them */
   }
 }
 

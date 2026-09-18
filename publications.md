@@ -6,9 +6,13 @@ layout: splash
 
 ## First-Author
 
+**Zihao Wu**, Daniel J. Eisenstein, Benjamin D. Johnson, Lars Hernquist, *et al.*  
+*JADES: Dynamical Measurements of Dark Matter Halo Masses at z ≈ 7 Using Galaxy Pairs*  
+arXiv e-prints, [arXiv:2609.17756 (2026)](https://arxiv.org/abs/2609.17756)
+
 **Zihao Wu**, Daniel J. Eisenstein, Benjamin D. Johnson, Kevin Hainline, *et al.*   
 *JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr*  
-arXiv e-prints, [arXiv:2601.15960 (2026)](https://arxiv.org/abs/2601.15960)
+[*The Astrophysical Journal*, 1006, 18 (2026)](https://iopscience.iop.org/article/10.3847/1538-4357/ae7723)
 
 **Zihao Wu**, Benjamin D. Johnson, Daniel J. Eisenstein, Phillip Cargile, *et al.*  
 *JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: Wisp Subtraction with the Nonnegative Matrix Factorization Algorithm*  

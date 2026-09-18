@@ -1,6 +1,6 @@
 ---
-title: "Software"
-permalink: /software/
+title: "Code"
+permalink: /code/
 layout: splash
 classes:
   - wide-figures
