@@ -59,7 +59,7 @@ author:
 #    - label: " ADS"
 #      icon: "fas fa-database"
 #      url: "https://ui.adsabs.harvard.edu/"
-    - label: "ADS Publications"
+    - label: "Publications"
       icon: "fas fa-database"  # Academicons icon for ADS
       url: "https://ui.adsabs.harvard.edu/public-libraries/kbQVZ9X4TUG2NI7WKBXo8A"
     - label: "GitHub"
