@@ -400,7 +400,12 @@ body.wide-figures {
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.65fr);
     gap: 2.25rem;
     align-items: start;
-    margin-bottom: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  /* Tighter spacing between entries: the theme puts 2em above each h2. */
+  .page__content h2 {
+    margin-top: 1.5em;
   }
 
   .entry-text > :first-child {
@@ -522,7 +527,7 @@ body.wide-figures {
     .entry-row {
       grid-template-columns: minmax(0, 1fr);
       gap: 0.5rem;
-      margin-bottom: 1.75rem;
+      margin-bottom: 1rem;
     }
   }
 

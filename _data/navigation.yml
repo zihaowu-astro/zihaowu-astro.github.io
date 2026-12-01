@@ -10,7 +10,7 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
-  - title: "Code"
+  - title: "Software"
     url: /code/
   # - title: "Photos"   # hidden from the menu; the page still exists
   #   url: /moments/
