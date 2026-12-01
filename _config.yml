@@ -56,18 +56,15 @@ author:
     - label: "zihao.wu@cfa.harvard.edu "
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:zihao.wu@cfa.harvard.edu"
-    # - label: "GitHub"
-    #   icon: "fab fa-fw fa-github"
-    #   url: "https://github.com/mason-github"
-    - label: "Google Scholar"
-      icon: "fas fa-graduation-cap"
-      url: "https://scholar.google.com/citations?user=9SaZM6EAAAAJ&hl=en&oi=ao"
 #    - label: " ADS"
 #      icon: "fas fa-database"
 #      url: "https://ui.adsabs.harvard.edu/"
     - label: "ADS Publications"
       icon: "fas fa-database"  # Academicons icon for ADS
       url: "https://ui.adsabs.harvard.edu/public-libraries/kbQVZ9X4TUG2NI7WKBXo8A"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/zihaowu-astro"
 
 
 # Reading Files
@@ -86,6 +83,7 @@ exclude:
   - Capfile
   - config
   - Gemfile
+  - "*.gemspec"
   - Gruntfile.js
   - gulpfile.js
   - LICENSE

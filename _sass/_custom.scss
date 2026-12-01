@@ -56,6 +56,42 @@ body {
   flex: 0 0 auto;
 }
 
+/* "Home" sits on the left, flush with the page column and marked with a house icon;
+   the other links stay on the right, ending flush with the column's right edge. */
+.greedy-nav .visible-links .masthead__menu-item--home {
+  margin-right: auto;
+}
+
+.greedy-nav .visible-links .masthead__menu-item--home a {
+  margin-left: 0;
+}
+
+.greedy-nav .visible-links li:last-child a {
+  margin-right: 0;
+}
+
+.greedy-nav .visible-links a i {
+  /* Reserve the icon's width before Font Awesome loads, so the phone menu measures
+     "Home" at its final width and collapses the right links into the menu correctly. */
+  display: inline-block;
+  width: 1.125em;
+  text-align: center;
+  margin-right: 0.45em;
+  font-size: 0.85em;
+  /* Font Awesome glyphs hang 0.125em below the baseline; lift the house so its base
+     sits on the same line as the bottom of "Home". */
+  vertical-align: 0.125em;
+}
+
+/* Underline: a thin bar on hover, kept visible under the current page's link. */
+.greedy-nav .visible-links a::before {
+  height: 2px;
+}
+
+.greedy-nav .visible-links a.is-current::before {
+  transform: scaleX(1);
+}
+
 .greedy-nav .visible-links a {
   margin: 0 0.7rem;
 }
@@ -90,6 +126,7 @@ body {
   max-width: unset;
   margin-right: 0;
   border: 0;
+  padding: 0; /* the theme's 5px frame padding inset the photo, so the name below stuck out past its left edge */
 }
 
 .author__content {
@@ -384,15 +421,6 @@ body.wide-figures {
   }
 }
 
-/* Home page: first-author publication list, set smaller than the body text. */
-.page__content .home-publications {
-  p,
-  li {
-    font-size: 0.855em; /* 5% below the theme's 0.9em body text */
-    text-align: left; /* entries use hard line breaks, so justified text would stretch them */
-  }
-}
-
 @media (max-width: 49.99em) {
   html,
   body {
@@ -554,5 +582,123 @@ body.wide-figures {
     width: 100%;
     height: auto;
     max-height: 62vh;
+  }
+}
+
+/* Splash pages (Research) start with an h1 that the theme sets flush under the menu bar;
+   give it some room. */
+.layout--splash .page__content > h1:first-child {
+  margin-top: 1.25em;
+}
+
+/* Asymmetric uncertainties, e.g. 5 (+3, −2): the upper and lower errors stacked. */
+.asym-err {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: middle;
+  margin: 0 0.1em;
+  font-size: 0.7em;
+  line-height: 1.05;
+  text-align: left;
+
+  sup,
+  sub {
+    position: static;
+    vertical-align: baseline;
+    font-size: 1em;
+    line-height: inherit;
+  }
+}
+
+/* Research page: a section's figures come after its text, centered. */
+.page__content figure.research-fig {
+  display: block;
+  max-width: 520px;
+  margin: 1.75em auto 2.75em;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  figcaption {
+    margin-top: 0.6em;
+  }
+}
+
+/* Several figures in one section sit side by side. Each takes width in proportion to
+   its aspect ratio (square ≈ 1, spectrum ≈ 2), so the images come out the same height. */
+.page__content .research-figs {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 1.75em 0 2.75em;
+
+  figure.research-fig {
+    max-width: none;
+    margin: 0;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  figure.research-fig--wide {
+    flex-grow: 2;
+  }
+
+  /* High-redshift row: the overdensity map (1.04:1) beside a column holding the GS-z14-1
+     spectrum (3.72:1) above its imaging mosaic (1.74:1). All three images are trimmed of
+     white margins so their top and side edges line up. A 1 : 1 split gives the map
+     half the row. */
+  figure.research-fig--overdensity {
+    flex-grow: 1;
+  }
+
+  .research-figcol {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25em;
+
+    figure.research-fig {
+      flex: none;
+      margin: 0;
+    }
+  }
+
+  /* Halo-mass row: the calibration figure is 2.64:1 and the cropped SHMR figure 1.66:1. */
+  figure.research-fig--halo-calib {
+    flex-grow: 2.64;
+  }
+
+  figure.research-fig--halo-shmr {
+    flex-grow: 1.66;
+  }
+
+  /* Observation-techniques row: the three-panel DSS comparison is 2.73:1, the wisp figure 1.22:1. */
+  figure.research-fig--dss {
+    flex-grow: 2.73;
+  }
+
+  figure.research-fig--wisp {
+    flex-grow: 1.22;
+  }
+}
+
+@media (max-width: 49.99em) {
+  .page__content .research-figs {
+    flex-direction: column;
+    gap: 1.5em;
+
+    figure.research-fig,
+    .research-figcol {
+      flex: none;
+      width: 100%;
+    }
+
+    .research-figcol {
+      gap: 1.5em;
+    }
   }
 }

@@ -111,30 +111,41 @@
            
           
         </a>
-        <ul class="visible-links"><li class="masthead__menu-item">
+        <ul class="visible-links"><li class="masthead__menu-item masthead__menu-item--home">
               <a
                 href="/"
+                 class="is-current" aria-current="page"
                 
                 
-              >Home</a>
+              ><i class="fas fa-house" aria-hidden="true"></i>Home</a>
             </li><li class="masthead__menu-item">
               <a
                 href="/assets/cv.pdf"
                 
                 
+                 target="_blank" rel="noopener"
               >CV</a>
             </li><li class="masthead__menu-item">
               <a
                 href="/research/"
                 
                 
+                
               >Research</a>
             </li><li class="masthead__menu-item">
               <a
-                href="/moments/"
+                href="/publications/"
                 
                 
-              >Photos</a>
+                
+              >Publications</a>
+            </li><li class="masthead__menu-item">
+              <a
+                href="/code/"
+                
+                
+                
+              >Code</a>
             </li></ul>
         
         <button class="greedy-nav__toggle hidden" type="button">
@@ -199,11 +210,11 @@
           
         
           
-            <li><a href="https://scholar.google.com/citations?user=9SaZM6EAAAAJ&hl=en&oi=ao" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span class="label">Google Scholar</span></a></li>
+            <li><a href="https://ui.adsabs.harvard.edu/public-libraries/kbQVZ9X4TUG2NI7WKBXo8A" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-database" aria-hidden="true"></i><span class="label">ADS Publications</span></a></li>
           
         
           
-            <li><a href="https://ui.adsabs.harvard.edu/public-libraries/kbQVZ9X4TUG2NI7WKBXo8A" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fas fa-database" aria-hidden="true"></i><span class="label">ADS Publications</span></a></li>
+            <li><a href="https://github.com/zihaowu-astro" rel="nofollow noopener noreferrer me" itemprop="sameAs"><i class="fab fa-fw fa-github" aria-hidden="true"></i><span class="label">GitHub</span></a></li>
           
         
       
@@ -290,7 +301,7 @@
 
       <section class="page__content" itemprop="text">
         
-        <h1>About Me</h1>
+        <h1>About</h1>
 
 <figure class="about-mobile-avatar-wrap">
   <img src="/assets/images/headshot.jpg" alt="Zihao Wu" class="about-mobile-avatar" />
@@ -298,11 +309,7 @@
 
 <p>I am Zihao Wu (吴梓豪), a PhD student in the Department of Astronomy at Harvard University, advised by Professor <a href="https://scholar.harvard.edu/deisenstein/">Daniel J. Eisenstein</a>. I am a member of the <a href="https://jades-survey.github.io/">JWST Advanced Deep Extragalactic Survey (JADES)</a>.</p>
 
-<p>My research focuses on JWST observations of galaxies in the early Universe. I currently lead a <a href="https://www.stsci.edu/jwst-program-info/program/?program=12340">JWST Cycle 5 program</a> as Principal Investigator, targeting one of the earliest known galaxy overdensities at z ≈ 10.5 with 36 hr of NIRSpec spectroscopy. The observed galaxy abundance in this system far exceeds predictions from current cosmological simulations, making it a powerful laboratory for testing models of large-scale structure formation and galaxy evolution at cosmic dawn.</p>
-
-<p>I also develop advanced photometry method to study galaxies at z = 14. I build a forward-modeling photometric technique that provides accurate JWST/MIRI measurements for the most luminous known z = 14 galaxy, JADES-GS-z14-0, and the faintest known object, JADES-GS-z14-1. I lead a comprehensive NIRSpec, NIRCam, and MIRI study of JADES-GS-z14-1, using a total of 240 hours of JWST observations. Addtionally, I contributed to the JADES data reduction pipeline by developing a multi-component wisp template based on non-negative matrix factorization (NMF), which significantly improves the removal of wisp artifacts—one of the most challenging sources of contamination.</p>
-
-<p>Outside of research, I enjoy long-distance cycling, hiking, playing guitar, and reading. I have biked over 2,000 km, including a 900 km journey across the Yunnan Plateau, serving as the rear support rider handling mechanical repairs. Born in Sichuan, I have always loved hotpot and spicy food.</p>
+<p>My research focuses on JWST observations of galaxies in the early Universe. I currently lead a <a href="https://www.stsci.edu/jwst-program-info/program/?program=12340">JWST Cycle 5 program</a> as Principal Investigator, targeting one of the earliest known galaxy overdensities at z ≈ 10.5 with 36 hr of NIRSpec spectroscopy. Alongside these observations, I develop dynamical methods to measure dark matter halo masses at high redshift, using them to uncover the origin of the unexpectedly bright galaxy population in the early Universe.</p>
 
 <h2 id="education">Education</h2>
 
@@ -313,34 +320,6 @@ Ph.D. Candidate in Astronomy &amp; Astrophysics (Advisor: Daniel J. Eisenstein)<
 <p><strong>Peking University</strong>, Beijing, China<br />
 B.S. in Astrophysics  (Advisor: Luis C. Ho) <br />
 2019 - 2023</p>
-
-<h2 id="selected-publications">Selected Publications</h2>
-
-<p><strong>Zihao Wu</strong>, Daniel J. Eisenstein, Benjamin D. Johnson, Kevin Hainline, <em>et al.</em><br />
-<em>JADES: A Prominent Galaxy Overdensity Candidate within the First 500 Myr</em><br />
-arXiv e-prints, <a href="https://arxiv.org/abs/2601.15960">arXiv:2601.15960 (2026)</a></p>
-
-<p><strong>Zihao Wu</strong>, Benjamin D. Johnson, Daniel J. Eisenstein, Phillip Cargile, <em>et al.</em><br />
-<em>JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: Wisp Subtraction with the Non-negative Matrix Factorization Algorithm</em><br />
-arXiv e-prints, <a href="https://arxiv.org/abs/2601.15958">arXiv:2601.15958 (2026)</a></p>
-
-<p><strong>Zihao Wu</strong>, Daniel J. Eisenstein, Benjamin D. Johnson, Peter Jakobsen, <em>et al.</em><br />
-<em>JADES-GS-z14-1: A Compact, Faint Galaxy at z ≈ 14 with Weak Metal Lines from Extremely Deep JWST MIRI, NIRCam, and NIRSpec Observations</em><br />
-<a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae01a1"><em>The Astrophysical Journal</em>, 992, 212 (2025)</a></p>
-
-<p><strong>Zihao Wu</strong>, Luis C. Ho<br />
-<em>Detecting Intermediate-mass Black Holes Using Quasar Microlensing</em><br />
-<a href="https://iopscience.iop.org/article/10.3847/1538-4357/adcec3"><em>The Astrophysical Journal</em>, 985, 2 (2025)</a></p>
-
-<p><strong>Zihao Wu</strong>, Luis C. Ho, Ming-Yang Zhuang<br />
-<em>An Elusive Population of Massive Disk Galaxies Hosting Double-lobed Radio-loud AGNs</em><br />
-<a href="https://iopscience.iop.org/article/10.3847/1538-4357/ac9cd5"><em>The Astrophysical Journal</em>, 941, 95 (2022)</a></p>
-
-<p>J. Helton, G. Rieke, S. Alberts, <strong>Z. Wu</strong>, D. Eisenstein, <em>et al.</em><br />
-<em>JWST/MIRI Photometric Detection at 7.7 μm of the Stellar Continuum and Nebular Emission in a Galaxy at z &gt; 14</em><br />
-<a href="https://www.nature.com/articles/s41550-025-02503-z"><em>Nature Astronomy</em>, 1–12 (2025)</a></p>
-
-<p><a href="/publications/">View full publication list</a></p>
 
         
       </section>

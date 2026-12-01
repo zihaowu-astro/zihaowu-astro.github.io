@@ -2,11 +2,15 @@
 main:
   - title: "Home"
     url: /
+    icon: "fas fa-house"
   - title: "CV"
     url: /assets/cv.pdf
+    target: "_blank"
   - title: "Research"
     url: /research/
+  - title: "Publications"
+    url: /publications/
   - title: "Code"
     url: /code/
-  - title: "Photos"
-    url: /moments/
+  # - title: "Photos"   # hidden from the menu; the page still exists
+  #   url: /moments/
