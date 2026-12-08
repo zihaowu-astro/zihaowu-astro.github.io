@@ -6,6 +6,10 @@ layout: splash
 
 ## First-Author
 
+**Zihao Wu**, Daniel J. Eisenstein, Francesco D'Eugenio, Erica Nelson, *et al.*  
+*Source–Line Associations in JWST/NIRSpec Dense-Shutter Spectroscopy*  
+arXiv e-prints, [arXiv:2609.35423 (2026)](https://arxiv.org/abs/2609.35423)
+
 **Zihao Wu**, Daniel J. Eisenstein, Benjamin D. Johnson, Lars Hernquist, *et al.*  
 *JADES: Dynamical Measurements of Dark Matter Halo Masses at z ≈ 7 Using Galaxy Pairs*  
 arXiv e-prints, [arXiv:2609.17756 (2026)](https://arxiv.org/abs/2609.17756)
