@@ -83,12 +83,13 @@ body {
   vertical-align: 0.125em;
 }
 
-/* Underline: a thin bar on hover, kept visible under the current page's link. */
+/* Underline: a thin bar on hover, kept visible under the current page's link
+   (except "Home": on the home page it stays plain, showing the bar only on hover). */
 .greedy-nav .visible-links a::before {
   height: 2px;
 }
 
-.greedy-nav .visible-links a.is-current::before {
+.greedy-nav .visible-links li:not(.masthead__menu-item--home) > a.is-current::before {
   transform: scaleX(1);
 }
 
